@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="قائمة الكافيتريا الرقمية - مشروبات ساخنة وباردة، ساندويتشات، حلويات">
+  <meta http-equiv="Content-Security-Policy" 
+        content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self';">
+  <title>☕ قائمة الكافيتريا</title>
+  <link rel="stylesheet" href="public/css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
+</head>
+<body>
+
+  <!-- الهيدر -->
+  <header class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>☕ الكافيتريا</h1>
+      <p>استمتع بأشهى المشروبات والمأكولات</p>
+      <div class="hero-badges">
+        <span>🔥 مشروبات ساخنة</span>
+        <span>🧊 باردة</span>
+        <span>🥪 ساندويتشات</span>
+        <span>🍫 حلويات</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- شريط البحث -->
+  <div class="search-bar">
+    <input type="search" id="searchInput" placeholder="🔍 ابحث عن منتج..." aria-label="بحث">
+  </div>
+
+  <!-- أزرار الأقسام -->
+  <nav class="categories" id="categoriesNav" aria-label="الأقسام"></nav>
+
+  <!-- قائمة المنتجات -->
+  <main class="menu-container" id="menuContainer"></main>
+
+  <!-- الفوتر -->
+  <footer class="footer">
+    <p>© 2025 الكافيتريا — جميع الحقوق محفوظة</p>
+    <p class="footer-note">📱 امسح الـ QR لمشاهدة القائمة</p>
+  </footer>
+
+  <!-- زر واتساب عائم -->
+  <a href="https://wa.me/201234567890?text=مرحباً،%20أريد%20الاستفسار%20عن%20المنتجات" 
+     class="whatsapp-btn" target="_blank" rel="noopener" aria-label="تواصل واتساب">
+    💬
+  </a>
+
+  <script src="public/js/data.js"></script>
+  <script src="public/js/main.js"></script>
+</body>
+</html>
